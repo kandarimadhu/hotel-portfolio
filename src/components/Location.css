@@ -1,0 +1,57 @@
+.location {
+  padding: 5rem 0;
+  background: #f3ede8;
+}
+
+.loc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 1.5rem;
+}
+
+.loc-info p {
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 400;
+  color: #3d3530;
+}
+
+.loc-info i {
+  width: 24px;
+  color: #c8a88a;
+  font-size: 1.2rem;
+}
+
+.chef-badge {
+  margin-top: 1.2rem;
+  background: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 40px;
+  display: inline-block;
+}
+
+.contact-card {
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 28px;
+}
+
+.contact-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.3rem;
+}
+
+.contact-card p {
+  color: #5f534b;
+  margin-bottom: 1.2rem;
+}
+
+@media (max-width: 992px) {
+  .loc-grid {
+    grid-template-columns: 1fr;
+  }
+}

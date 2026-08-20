@@ -1,0 +1,49 @@
+.booking {
+  padding: 5rem 0;
+  background: #fffcf9;
+}
+
+.booking-form {
+  max-width: 620px;
+  margin: 2rem auto 0;
+  background: #f6f0ea;
+  padding: 2.5rem;
+  border-radius: 32px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.02);
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1 1 200px;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #ddd2c9;
+  border-radius: 40px;
+  background: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #c8a88a;
+  box-shadow: 0 0 0 3px rgba(200, 168, 138, 0.2);
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .booking-form {
+    padding: 1.5rem;
+  }
+}

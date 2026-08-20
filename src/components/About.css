@@ -1,0 +1,57 @@
+.about {
+  padding: 5rem 0;
+  background: #fffcf9;
+}
+
+.about-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 1rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: #3e3631;
+  font-weight: 300;
+  font-size: 1.05rem;
+}
+
+.about-highlight {
+  background: #f6f0ea;
+  padding: 1.8rem 2rem;
+  border-radius: 20px;
+  border-left: 6px solid #c8a88a;
+}
+
+.about-highlight h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.philosophy {
+  background: #fff;
+  border-left-color: #1f1b18;
+}
+
+.philosophy .star {
+  margin-top: 0.8rem;
+  font-weight: 300;
+}
+
+.philosophy .star i {
+  color: #c8a88a;
+}
+
+@media (max-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}

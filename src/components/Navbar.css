@@ -1,0 +1,91 @@
+.navbar {
+  background: rgba(255, 252, 249, 0.92);
+  backdrop-filter: blur(10px);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(200, 168, 138, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1f1b18;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #c8a88a;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav-links a {
+  color: #3d3530;
+  transition: 0.2s;
+  position: relative;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #c8a88a;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: #1f1b18;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #1f1b18;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.2rem 0 0.5rem;
+    border-top: 1px solid #e8dfd8;
+    margin-top: 0.8rem;
+  }
+  
+  .nav-links.open {
+    display: flex;
+  }
+}

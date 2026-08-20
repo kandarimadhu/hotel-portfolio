@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b7b12c16.css",
+    "main.js": "/static/js/main.edda09a6.js",
+    "static/media/hotel1.jpg": "/static/media/hotel1.5f29c922cc189d77cae6.jpg",
+    "static/media/hotel2.jpg": "/static/media/hotel2.09fe3232ad3291e68d2e.jpg",
+    "index.html": "/index.html",
+    "main.b7b12c16.css.map": "/static/css/main.b7b12c16.css.map",
+    "main.edda09a6.js.map": "/static/js/main.edda09a6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b7b12c16.css",
+    "static/js/main.edda09a6.js"
+  ]
+}

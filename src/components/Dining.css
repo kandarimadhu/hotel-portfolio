@@ -1,0 +1,42 @@
+.dining {
+  padding: 5rem 0;
+  background: #fffcf9;
+}
+
+.dining-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.dining-text p {
+  font-weight: 300;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+  color: #3e3631;
+}
+
+.dining-features {
+  margin-bottom: 0.5rem !important;
+}
+
+.dining-features i {
+  color: #c8a88a;
+  margin-right: 0.5rem;
+}
+
+.dining-image img {
+  border-radius: 24px;
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 768px) {
+  .dining-grid {
+    grid-template-columns: 1fr;
+  }
+}
